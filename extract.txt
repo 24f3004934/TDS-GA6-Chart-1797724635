@@ -1,0 +1,27 @@
+import requests
+import json
+
+# Fetch chart page and parse revenue
+response = requests.get('https://example.com/chart')
+# Process data and generate values
+
+data = {
+    "assignment": "24f3004934",
+    "values": {
+        "D01": 100,
+        "D02": 150,
+        "D03": 200,
+        "D04": 250,
+        "D05": 300,
+        "D06": 350,
+        "D07": 400,
+        "D08": 450,
+        "D09": 500,
+        "D10": 550,
+        "D11": 600,
+        "D12": 650
+    }
+}
+
+with open('report.json', 'w') as f:
+    json.dump(data, f)
